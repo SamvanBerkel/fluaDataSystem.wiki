@@ -2,49 +2,61 @@
   {
     "name": "Sam van Berkel",
     "gender": "Male",
-    "age": 23,
-    "birthDate": "26-10-1996",
-    "weight": "71 KG",
     "intakes": [
       {
         "date": "28-11-2019",
         "amount": "300"
       }
     ],
-    "hardwareId": "1"
-  }, {
-    "name": "Pieter van Driel",
+    "hardwareId": "1",
+    "patientNumber": "972013",
+    "phoneNumber": "06-12345678",
+    "limit": "500",
+    "birthdate": "26-10-1996"
+  },
+  {
+    "name": "Jan kortekaas",
     "gender": "Male",
-    "age": 22,
-    "birthDate": "15-10-1997",
-    "weight": "74 KG",
     "intakes": [
       {
         "date": "28-11-2019",
         "amount": "300"
       }
     ],
-    "hardwareId": "2"
-  },  {
-    "name": "Ruben van Duyn",
-    "gender": "Male",
-    "age": 22,
-    "birthDate": "15-10-1997",
-    "weight": "74 KG",
+    "hardwareId": "1",
+    "patientNumber": "972013",
+    "phoneNumber": "06-12345678",
+    "limit": "500",
+    "birthdate": "26-10-1996"
+  },
+  {
+    "name": "Amber Hoogenboom",
+    "gender": "Female",
     "intakes": [
       {
         "date": "28-11-2019",
         "amount": "300"
       }
     ],
-    "hardwareId": "3"
-  }, {
-    "name": "Amber Kortekaas",
+    "hardwareId": "1",
+    "patientNumber": "972013",
+    "phoneNumber": "06-12345678",
+    "limit": "500",
+    "birthdate": "26-10-1996"
+  },
+  {
+    "name": "Theo Maassen",
     "gender": "Male",
-    "age": 65,
-    "birthDate": "35-8-1950",
-    "weight": "98 KG",
-    "intakes": [],
-    "hardwareId": "4"
+    "intakes": [
+      {
+        "date": "28-11-2019",
+        "amount": "300"
+      }
+    ],
+    "hardwareId": "1",
+    "patientNumber": "972013",
+    "phoneNumber": "06-12345678",
+    "limit": "500",
+    "birthdate": "26-10-1996"
   }
 ]
