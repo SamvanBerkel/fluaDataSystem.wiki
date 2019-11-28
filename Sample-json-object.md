@@ -6,7 +6,10 @@
     "birthDate": "26-10-1996",
     "weight": "71 KG",
     "intakes": [
-      "300"
+      {
+        "date": "28-11-2019",
+        "amount": "300"
+      }
     ],
     "hardwareId": "1"
   }, {
@@ -16,8 +19,10 @@
     "birthDate": "15-10-1997",
     "weight": "74 KG",
     "intakes": [
-      "300",
-      "400"
+      {
+        "date": "28-11-2019",
+        "amount": "300"
+      }
     ],
     "hardwareId": "2"
   },  {
@@ -27,20 +32,19 @@
     "birthDate": "15-10-1997",
     "weight": "74 KG",
     "intakes": [
-      "300",
-      "400"
+      {
+        "date": "28-11-2019",
+        "amount": "300"
+      }
     ],
-    "hardwareId": "2"
+    "hardwareId": "3"
   }, {
     "name": "Amber Kortekaas",
     "gender": "Male",
     "age": 65,
     "birthDate": "35-8-1950",
     "weight": "98 KG",
-    "intakes": [
-      "300",
-      "400"
-    ],
-    "hardwareId": "3"
+    "intakes": [],
+    "hardwareId": "4"
   }
 ]
